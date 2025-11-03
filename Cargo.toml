@@ -1,0 +1,12 @@
+[package]
+name = "image-tools"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.100"
+clap = { version = "4.5.51", features = ["derive"] }
+tracing-subscriber = "0.3.20"
+oxipng = { version = "9.1.2", default-features = false }
+image = "0.25.6"
+log = "0.4.28"
